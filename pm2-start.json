@@ -1,0 +1,14 @@
+{
+  "apps": [
+    {
+      "name": "miltonterapia",
+      "script": "yarn",
+      "args": "start",
+      "autorestart": true,
+      "watch": true,
+      "env": {
+        "PORT": 3003
+      }
+    }
+  ]
+}
